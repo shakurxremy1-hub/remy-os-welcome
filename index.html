@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>You're in — REMY OS Client Systems</title>
+<meta name="robots" content="noindex" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#0a0b0a;--panel:#141614;--ink:#e8ece6;--dim:#9aa39a;--line:rgba(232,236,230,.14);--acid:#c6f24e;
+    --ff-d:"Space Grotesk",sans-serif;--ff-b:"Inter",sans-serif;--ff-m:"JetBrains Mono",monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font-family:var(--ff-b);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:32px 20px}
+  .card{max-width:620px;width:100%}
+  .kick{font-family:var(--ff-m);font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--acid);margin-bottom:16px}
+  h1{font-family:var(--ff-d);font-weight:600;font-size:clamp(1.9rem,5.5vw,2.7rem);line-height:1.05;letter-spacing:-.02em}
+  .sub{color:var(--dim);margin-top:16px}
+  .steps{margin-top:38px;display:flex;flex-direction:column;gap:14px}
+  .step{background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:24px 22px;display:flex;gap:18px;align-items:flex-start}
+  .step .n{font-family:var(--ff-m);color:var(--acid);font-size:14px;flex:0 0 auto;margin-top:2px}
+  .step h3{font-family:var(--ff-d);font-weight:600;font-size:1.15rem;margin-bottom:4px}
+  .step p{font-size:14px;color:var(--dim);margin-bottom:14px}
+  .btn{display:inline-block;font-family:var(--ff-m);font-size:11px;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;background:var(--acid);color:#0a0b0a;padding:13px 22px;border-radius:3px;font-weight:500;transition:transform .15s}
+  .btn:hover{transform:translateY(-2px)}
+  .btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+  .next{margin-top:32px;font-size:14.5px;color:var(--dim);border-top:1px solid var(--line);padding-top:24px}
+  .next b{color:var(--ink);font-family:var(--ff-d)}
+  footer{margin-top:30px;font-family:var(--ff-m);font-size:11px;color:var(--dim)}
+  footer a{color:var(--acid)}
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="kick">REMY OS · Client Systems</div>
+    <h1>Payment received. Welcome to the build.</h1>
+    <p class="sub">Two things to do now — five minutes total — and we're moving.</p>
+
+    <div class="steps">
+      <div class="step">
+        <div class="n">01</div>
+        <div>
+          <h3>Fill the intake</h3>
+          <p>What your business does, who buys, what you're trying to unlock. This is what we work from.</p>
+          <a class="btn" href="https://shakurxremy1-hub.github.io/remy-os-client-intake/">Open the intake form</a>
+        </div>
+      </div>
+      <div class="step">
+        <div class="n">02</div>
+        <div>
+          <h3>Book your kickoff call</h3>
+          <p>30 minutes. Bring your questions — you'll leave with a plan and a timeline.</p>
+          <a class="btn ghost" href="https://calendly.com/shakur-opmventuresllc">Pick a time</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="next">
+      <b>What happens next:</b> on the call we lock the offer, the target customer, and the dates. Build starts right after — your site is live within 14 days of a completed intake.
+    </div>
+
+    <footer>
+      Questions? <a href="mailto:shakur@opmventuresllc.com">shakur@opmventuresllc.com</a> · 646-688-3442<br>
+      REMY OS Client Systems · operated by OPM VENTURES LLC
+    </footer>
+  </div>
+</body>
+</html>
